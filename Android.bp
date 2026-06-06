@@ -58,7 +58,6 @@ java_test {
     ],
     java_resource_dirs: [
         "beans/src/test/resources",
-        "logging/src/test/resources",
         "sql/src/test/resources",
         "support/src/test/resources",
     ],
